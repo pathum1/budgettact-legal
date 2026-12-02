@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · BudgetTact</title>
+<style>
+:root { color-scheme: light dark; --accent: #0f8a6c; }
+body { font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+       max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+header a { color: inherit; text-decoration: none; font-weight: 700; }
+nav { margin: 8px 0 28px; display: flex; gap: 18px; font-size: 15px; }
+a { color: var(--accent); }
+h1 { font-size: 30px; margin: 0 0 4px; }
+h2 { font-size: 20px; margin-top: 32px; }
+h3 { font-size: 16px; margin-top: 20px; }
+.updated { opacity: .7; font-size: 14px; margin-top: 0; }
+li { margin: 6px 0; }
+footer { margin-top: 48px; font-size: 14px; opacity: .7; }
+</style>
+</head>
+<body>
+<header><a href="./">BudgetTact</a></header>
+<nav><a href="./">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+<main>
+<h1>Privacy Policy</h1>
+<p class="updated">Last updated: December 2, 2026</p>
+<h2>1. Introduction</h2>
+<p>BudgetTact (&quot;we,&quot; &quot;our,&quot; or &quot;the app&quot;) is operated by Pathum Wijayasooriya (&quot;Provider&quot;). This Privacy Policy explains how we collect, use, store, and protect your information when you use our financial management application on Android or iPhone (iOS).</p>
+<h2>2. Information BudgetTact Handles</h2>
+<p>BudgetTact stores your transaction and budget records locally. Purchase verification, optional usage analytics, and optional voice recognition involve separate data flows described below. Data you choose to export, share, or send to support may also leave your device.</p>
+<h3>2.1 Records stored on your device</h3>
+<ul>
+  <li>Financial data: Transaction amounts, dates, merchant names, categories</li>
+  <li>Budget information: Income, expense categories, budget allocations</li>
+  <li>Account details: Bank names (no account numbers or credentials)</li>
+  <li>SMS data on Android (with permission): Transaction-related messages from senders you set up, read on your device and processed into your encrypted database</li>
+  <li>Bank messages on iPhone (optional): iOS does not let apps read your messages. If you set up an Apple Shortcuts automation that runs BudgetTact&#x27;s &quot;Add Bank SMS&quot; action, the message text and sender it passes are processed on your device into your encrypted database. BudgetTact receives only the messages your automation sends it.</li>
+  <li>BudgetTact does not automatically upload your transaction database or SMS inbox. Voice input uses supported on-device recognition only, with no online fallback. If local recognition is unavailable or fails, you can use manual entry instead.</li>
+</ul>
+<h3>2.2 Transmitted off your device</h3>
+<ul>
+  <li>Google Play Billing (Android) or Apple In-App Purchase (iPhone): Purchase tokens and transaction IDs, used to verify purchases</li>
+  <li>RevenueCat: Purchase history, product and entitlement status, purchase validation data, and a customer identifier used to validate and restore premium access and provide purchase reporting.</li>
+  <li>Usage analytics (optional, off by default): We use Aptabase to understand feature use and improve the app. New analytics events are recorded only after you opt in. You can turn this off in Settings → Share anonymous usage data. Turning it off stops new event recording; events already queued by the SDK may still be sent, and it does not erase previously sent analytics.</li>
+  <li>When enabled, analytics events describe screen visits, setup and permission outcomes, feature use, SMS parsing and review outcomes, and generic reminder or achievement actions. A Money Check-in event includes a budget-period key. These analytics event properties do not include transaction amounts, balances, account or bank names, merchant or SMS sender names, message content, or your name, email address or phone number.</li>
+  <li>Events also include timestamps, app version and build, operating system name and version, language/locale, debug/release status, SDK version, and a temporary session identifier. Aptabase receives the network connection and may infer approximate country from your IP address. Its published policy describes server-side identifiers derived from connection information with a daily-rotated salt. This is not GPS tracking, and BudgetTact does not request location permission on Android or iPhone.</li>
+  <li>Aptabase processes analytics on our behalf using its European Union cloud region. Its service is designed without advertising identifiers or cross-app tracking. See <a href="https://aptabase.com/legal/privacy">https://aptabase.com/legal/privacy</a> for its processing and retention details. We do not use these analytics for advertising.</li>
+</ul>
+<h3>2.3 Optional voice input</h3>
+<ul>
+  <li>Voice input uses strict on-device speech recognition. On Android, it requires Android 12 or later and an available on-device recognizer. On iOS, it requires on-device recognition support for the requested language. Every session requires local processing.</li>
+  <li>Voice input uses an English offline model that is already installed, preferring the one closest to your phone&#x27;s language. If none is installed, on Android 13 or later BudgetTact may ask your phone&#x27;s speech service to download one; the download is handled by that service and no audio is sent. On iPhone, BudgetTact asks you to turn on English Dictation in Settings instead. BudgetTact never falls back to online recognition. If recognition is unavailable or fails, use manual transaction entry instead.</li>
+</ul>
+<h2>3. How the App Uses Your Information</h2>
+<h3>3.1 Primary Purposes</h3>
+<ul>
+  <li>Process and categorize financial transactions locally on your device</li>
+  <li>Generate budgets, reports, charts, and summaries inside the app</li>
+  <li>Validate premium feature access through Google Play Billing or Apple In-App Purchase, and RevenueCat</li>
+  <li>Support optional features you choose to use, such as SMS transaction detection and voice input</li>
+</ul>
+<h3>3.2 Permissions and Legal Basis</h3>
+<ul>
+  <li>Consent: When you grant permissions such as SMS reading/receiving (Android), notifications, or microphone access for voice input, or set up a Shortcuts automation that sends bank messages to BudgetTact (iPhone)</li>
+  <li>Contract: To provide app features and premium services you request</li>
+  <li>Local app operation: Financial calculations and SMS parsing run on your device. Optional analytics records feature outcomes, not the contents of your ledger or SMS messages. Optional voice recognition is a separate process described in section 2.3.</li>
+</ul>
+<h2>4. Data Storage and Security</h2>
+<h3>4.1 Local Storage</h3>
+<ul>
+  <li>Your financial records are saved on your device in an encrypted database (AES-256, via SQLCipher)</li>
+  <li>The encryption key is held in the Android Keystore or the iOS Keychain</li>
+  <li>Incoming bank messages are held in app-private storage on your device until they are processed into the encrypted database</li>
+  <li>Encrypted backups are protected with a passphrase you choose</li>
+  <li>We do not automatically upload or back up your data to the cloud</li>
+</ul>
+<h3>4.2 Security Measures</h3>
+<ul>
+  <li>Parameterized SQL queries</li>
+  <li>Input validation</li>
+  <li>Uninstalling or clearing app storage removes local app data, but does not delete exported backups, shared reports, original messages in your messaging app, or records already held by analytics, purchase or support providers.</li>
+  <li>Aptabase cloud analytics and RevenueCat purchase requests use HTTPS. Voice input is limited to supported on-device recognition; when that support is unavailable, the app fails closed and offers manual entry instead.</li>
+  <li>Backup files use portable AES-256-GCM encryption and require your passphrase to open</li>
+</ul>
+<h2>5. Data Sharing and Disclosure</h2>
+<h3>5.1 We do not share with third parties except:</h3>
+<ul>
+  <li>Google Play Billing (Android): Purchase tokens, order/transaction identifiers, product identifiers, payment status, and related billing information needed to complete and verify purchases</li>
+  <li>Apple App Store (iPhone): Transaction identifiers, product identifiers, payment status, and related purchase information needed to complete and verify in-app purchases</li>
+  <li>RevenueCat: Purchase tokens, subscription/purchase status, product identifiers, entitlement status, and an app-generated customer identifier needed to validate and restore premium access</li>
+  <li>Aptabase: Opt-in usage events and technical/session metadata described in section 2.2, with approximate location potentially derived from the network connection. Analytics does not include ledger records, SMS content or GPS coordinates.</li>
+  <li>BudgetTact does not upload the transaction database, SMS inbox or bank messages to Google Play, Apple, RevenueCat or Aptabase. Voice input is limited to supported on-device recognition and does not fall back to another recognizer when local support is unavailable. Records you deliberately export, share or email are handled by the recipients you choose.</li>
+  <li>BudgetTact does not set or send your email address to RevenueCat. When you make a purchase, Google Play may process your Google account and payment information under Google&#x27;s own policies, and Apple may process your Apple Account and payment information under Apple&#x27;s own policies</li>
+  <li>Law enforcement: Only when legally required</li>
+</ul>
+<h3>5.2 No data is shared for:</h3>
+<ul>
+  <li>Advertising purposes</li>
+  <li>Marketing databases</li>
+  <li>Data brokers</li>
+  <li>Advertising analytics, profiling, or cross-app tracking</li>
+</ul>
+<h2>6. Your Rights and Choices</h2>
+<h3>6.1 Access and Control</h3>
+<ul>
+  <li>View all data: Within app interface</li>
+  <li>Export data: CSV/PDF formats</li>
+  <li>Delete local data: Delete records in the app; on Android, clear its storage through Settings → Apps → BudgetTact → Storage → Clear data; or uninstall (on iPhone, delete) the app. This does not remove original SMS messages, exported files or copies held by external services.</li>
+  <li>Revoke permissions: Android Settings → Apps, or iPhone Settings → BudgetTact</li>
+  <li>Stop sending bank messages on iPhone: Turn off or delete your Shortcuts automation, or switch off Bank SMS in BudgetTact&#x27;s Settings</li>
+  <li>For privacy or deletion enquiries about data held by the developer or purchase services, contact <a href="mailto:pathumwijayasooriya@gmail.com">pathumwijayasooriya@gmail.com</a>. We may need information to locate the relevant record; please do not send your SMS inbox, full bank details or payment-card details. Requests are assessed under applicable law and provider capabilities; we cannot promise deletion of unidentifiable analytics or records another provider must retain.</li>
+</ul>
+<h3>6.2 Regional Rights</h3>
+<ul>
+  <li>EU/UK residents: Rights under GDPR (access, rectification, erasure, portability, objection)</li>
+  <li>California residents: Rights under CCPA (access, deletion, opt-out of sale)</li>
+  <li>Other regions: Rights under local privacy laws</li>
+</ul>
+<h2>7. Data Retention</h2>
+<ul>
+  <li>Analytics: Aptabase states that analytics may be retained for up to five years. Its policy says it cannot fulfil individual deletion requests because it cannot identify which records belong to a particular person. Disabling analytics or uninstalling BudgetTact does not delete previously transmitted events.</li>
+  <li>Voice input: Audio is processed only by supported on-device recognition. If local recognition is unavailable or fails, you can use manual entry instead; there is no online fallback. Exported backups and reports remain where you saved or shared them until you or the recipient delete them.</li>
+  <li>Financial, SMS-derived, budget, account, category, and app-preference data: Retained locally on your device until you delete individual records in the app, clear the app&#x27;s local storage through Android settings, or uninstall (on iPhone, delete) BudgetTact</li>
+  <li>Premium purchase information: Retained by Google Play or Apple, and by RevenueCat, as needed to validate, restore, and manage premium access</li>
+  <li>Support emails: Not stored inside BudgetTact. If you contact the developer by email, your message is handled in the developer&#x27;s email account and retained only as needed to respond, resolve the issue, and meet legal or abuse-prevention needs</li>
+</ul>
+<h2>8. Children&#x27;s Privacy</h2>
+<p>BudgetTact does not ask for or collect age information. The app is intended to comply with Google Play and App Store age-rating and family-policy requirements. Parents and guardians are responsible for deciding whether BudgetTact is appropriate for a child or dependent user.</p>
+<h2>9. International Data Transfers</h2>
+<ul>
+  <li>Ledger calculations, SMS parsing, and supported voice recognition occur on your device. Voice input never falls back to online recognition; if local recognition is unavailable or fails, use manual entry.</li>
+  <li>If you enable anonymous usage analytics, the limited events described above are processed by Aptabase on servers in the European Union</li>
+  <li>Purchase validation may involve servers in other countries</li>
+  <li>The location and retention of data processed by external services or the support email provider depend on those services. Optional analytics requires your separate opt-in; using the app alone does not enable it.</li>
+</ul>
+<h2>10. Data Breach Notification</h2>
+<p>Because BudgetTact stores financial and SMS-derived data locally on your device and not on our servers, a breach of systems we control should not expose your local financial records. If we learn of a breach affecting systems used for purchase validation, support communications, or other data described in this policy, we will:</p>
+<ul>
+  <li>Notify affected users when required by applicable law and when we have a reliable way to contact them, such as through the app, store update notes, or email if the user contacted us by email</li>
+  <li>Provide details about what information was affected, where reasonably possible</li>
+  <li>Describe steps taken to address the breach</li>
+  <li>Offer guidance on protective measures</li>
+</ul>
+<h2>11. Automated Decision Making</h2>
+<p>BudgetTact may use on-device rules and calculations to assist you, but it does not make legally significant decisions about you. These features depend on information you enter, permissions you grant, and rules or preferences you choose.</p>
+<p>BudgetTact does not provide financial advice. Budgets, reports, and suggestions are informational only and should be reviewed by you before making financial decisions.</p>
+<ul>
+  <li>Transaction categorization: The app may apply categories based on user-created rules, saved merchant/category choices, or user-selected settings. You can edit categories manually</li>
+  <li>Budget reports and suggestions: Generated from information you provide in the app and intended only as personal finance assistance, not financial advice</li>
+  <li>Recurring payments: The app does not identify recurring payments for you unless you create or confirm recurring transaction rules or settings</li>
+</ul>
+<h2>12. Third-Party Links and External Services</h2>
+<p>You may choose to open the store, complete an external survey, email support, or share/export a report or backup. Recipients and external services process the information you provide under their own policies. Voice recognition, when available, is limited to on-device processing as described in section 2.3.</p>
+<h2>13. Changes to This Policy</h2>
+<p>We may update this policy to reflect changes in legal requirements, app features, or our privacy practices.</p>
+<p>Material changes will be communicated by updating the in-app Privacy Policy and, where appropriate, the Google Play or App Store listing or release notes. Email or in-app notification may be used only if those contact or notification methods are available and appropriate at the time of the change.</p>
+<h2>14. Contact Information</h2>
+<p>For privacy-related inquiries:</p>
+<p>Pathum Wijayasooriya</p>
+<p>Email: <a href="mailto:pathumwijayasooriya@gmail.com">pathumwijayasooriya@gmail.com</a></p>
+<p>For EU/UK residents - Data Protection Officer:</p>
+<p>Same as above</p>
+<h2>15. Dispute Resolution</h2>
+<ul>
+  <li>First, contact us to resolve informally</li>
+  <li>For unresolved disputes: Courts of Colombo District, Sri Lanka</li>
+  <li>EU residents may also contact their local data protection authority</li>
+</ul>
+<h2>16. Consent and Agreement</h2>
+<p>This policy explains our practices; it does not replace a permission prompt or your separate choice to enable optional analytics.</p>
+<p>We will update this notice when our practices change. Where consent is required for a new use, we will seek it separately.</p>
+<ul>
+  <li>You can use manual transaction entry without granting SMS or microphone permission or setting up a Shortcuts automation</li>
+  <li>Optional analytics remains off unless you enable it</li>
+  <li>You can revoke permissions and change analytics settings as described above</li>
+</ul>
+</main>
+<footer>© 2026 Pathum Wijayasooriya</footer>
+</body>
+</html>
